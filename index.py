@@ -48,17 +48,19 @@ print(f"difference:{Difference}")
 print(f"Product:{Product}")
 print(f"Division:{Division}")
 Secret_number = 12
-attempts = 3
+attempts = 0
 print("bonus: Guess the secret number to unlock the legendary tresure!")
-for attempt in range(1, attempts +1):
-    Guess = int(input(f"Attempt{attempts}:Enter your guess:"))
+for attempt in range(0, 3):
+    Guess = int(input(f"Attempt{attempts+1}:Enter your guess:"))
     if Guess == Secret_number:
         print("Wow! you unlocked the legendary tresure!")
         break
     elif Guess < Secret_number:
          print("Too low! Try again.")
+         attempts = attempt +1;
     else:
          print("Too high! Try again.")
+         attempts = attempt +1;
 else:
     print(f"sorry!Unable to unlock legendary tresure! the secret number was{secret_number}")
 
