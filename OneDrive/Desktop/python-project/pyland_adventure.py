@@ -81,7 +81,7 @@ if choice == "deposit":
 elif choice == "withdraw":
     amount = int(input("enter the amount you want to withdraw:"))
     withdraw(amount)
-elif choice == "check_balance":
+elif choice == "check balance":
     check_balance()
 else:
     print("Invalid input.")
